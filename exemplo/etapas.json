@@ -1,0 +1,54 @@
+{
+  "stages": [
+    {
+      "id": "picking",
+      "stage": "Picking",
+      "waitH": 6.4,
+      "transitH": 1.2,
+      "volume": 520,
+      "capacity": 1000,
+      "delayRate": 0.12,
+      "cost": 4200
+    },
+    {
+      "id": "packing",
+      "stage": "Packing",
+      "waitH": 10.8,
+      "transitH": 0.9,
+      "volume": 640,
+      "capacity": 1000,
+      "delayRate": 0.16,
+      "cost": 5100
+    },
+    {
+      "id": "loading-dock",
+      "stage": "Loading dock",
+      "waitH": 7.5,
+      "transitH": 0.6,
+      "volume": 1180,
+      "capacity": 1000,
+      "delayRate": 0.32,
+      "cost": 6800
+    },
+    {
+      "id": "line-haul",
+      "stage": "Line-haul",
+      "waitH": 2.0,
+      "transitH": 14.0,
+      "volume": 360,
+      "capacity": 900,
+      "delayRate": 0.64,
+      "cost": 18400
+    },
+    {
+      "id": "last-mile",
+      "stage": "Last mile",
+      "waitH": 9.6,
+      "transitH": 6.5,
+      "volume": 1120,
+      "capacity": 950,
+      "delayRate": 0.41,
+      "cost": 12900
+    }
+  ]
+}
