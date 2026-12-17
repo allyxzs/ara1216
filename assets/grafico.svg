@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Bottleneck score by logistics stage">
+<rect width="880" height="460" fill="#160a10"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#fff1f2">ARA 1216 — Bottleneck score by stage (0-100)</text>
+<line x1="436.0" y1="70" x2="436.0" y2="410" stroke="#fb7185" stroke-dasharray="5 5" opacity="0.55"/><text x="402.0" y="432" font-family="monospace" font-size="13" fill="#fda4af">medium 35</text>
+<line x1="548.0" y1="70" x2="548.0" y2="410" stroke="#fb7185" stroke-dasharray="5 5" opacity="0.55"/><text x="514.0" y="432" font-family="monospace" font-size="13" fill="#fda4af">high 55</text>
+<line x1="660.0" y1="70" x2="660.0" y2="410" stroke="#fb7185" stroke-dasharray="5 5" opacity="0.55"/><text x="626.0" y="432" font-family="monospace" font-size="13" fill="#fda4af">critical 75</text>
+<text x="40" y="108" font-family="monospace" font-size="16" fill="#ffe4e6">Last mile</text><rect x="240" y="86" width="439.4" height="34" rx="9" fill="#fb7185"/><text x="691.4" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">78.5 critical</text>
+<text x="40" y="172" font-family="monospace" font-size="16" fill="#ffe4e6">Loading dock</text><rect x="240" y="150" width="397.6" height="34" rx="9" fill="#f97316"/><text x="649.6" y="172" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">71.0 high</text>
+<text x="40" y="236" font-family="monospace" font-size="16" fill="#ffe4e6">Packing</text><rect x="240" y="214" width="308.0" height="34" rx="9" fill="#f97316"/><text x="560.0" y="236" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">55.0 high</text>
+<text x="40" y="300" font-family="monospace" font-size="16" fill="#ffe4e6">Picking</text><rect x="240" y="278" width="215.6" height="34" rx="9" fill="#facc15"/><text x="467.6" y="300" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">38.5 medium</text>
+<text x="40" y="364" font-family="monospace" font-size="16" fill="#ffe4e6">Line-haul</text><rect x="240" y="342" width="201.6" height="34" rx="9" fill="#facc15"/><text x="453.6" y="364" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">36.0 medium</text>
+</svg>
